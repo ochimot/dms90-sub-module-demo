@@ -1,0 +1,3 @@
+[submodule "libs"]
+	path = libs
+	url = https://github.com/ochimot/dms90-sub-module-partner-1.git
